@@ -561,4 +561,3 @@ h4 { font-weight: 600; }
 .soon-card .brand { margin-bottom: 32px; }
 .soon-card h1 { font-size: clamp(36px, 6vw, 52px); color: var(--navy); }
 .soon-card p { color: var(--muted); font-size: 17px; margin-top: 12px; }
-.soon-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
